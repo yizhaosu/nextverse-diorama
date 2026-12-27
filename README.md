@@ -5,9 +5,10 @@
 对 AI 说一句话，比如「海边的小书店，傍晚」，它就搭出一座像素小岛。能拖着转，能切白天、傍晚和夜里，还能自己再往上摆东西。
 
 <p>
-<img src="docs/bookshop.webp" width="32%" alt="海边的小书店，傍晚">
-<img src="docs/onsen.webp" width="32%" alt="雪山温泉小屋，夜里">
-<img src="docs/rooftop.webp" width="32%" alt="屋顶菜园，白天">
+<img src="docs/treehouse.webp" width="49%" alt="大树上的树屋，夜里">
+<img src="docs/cloud-cafe.webp" width="49%" alt="云上咖啡馆，傍晚">
+<img src="docs/late-night-store.webp" width="49%" alt="深夜便利店">
+<img src="docs/onsen.webp" width="49%" alt="雪山温泉小屋，夜里">
 </p>
 
 ## 怎么玩
@@ -18,13 +19,18 @@
 
 说法随便：只说心情、一句英文、一个很离谱的点子都行，说明书里教了 AI 怎么接。
 
-<img src="docs/six-sentences.webp" width="80%" alt="六种不同说法搭出来的岛">
+| 「神奇动物园咖啡屋」 | 「下雨的深夜，一只猫开的洗衣店」 |
+|---|---|
+| <img src="docs/zoo-cafe.webp" alt="神奇动物园咖啡屋"> | <img src="docs/cat-laundry.webp" alt="猫开的深夜洗衣店"> |
+| 长颈鹿把头伸进二楼窗户点单，企鹅端着冰咖啡 | 整家店就是一台滚筒洗衣机，里面转着一只袜子和一条小鱼干 |
+
+这两座的代码在 `islands/` 里。
 
 ## 人物
 
 小人有 6 种发型（男生碎盖、寸头、侧分，女生齐肩短发、长发、马尾），5 种肤色，可以随意换发色，还有 6 套便装。跟 AI 说「我是银色长发、穿运动服」就行。
 
-<img src="docs/characters.webp" width="80%" alt="开放的发型和衣服">
+<img src="docs/characters.webp" alt="六种发型和六套便装">
 
 ## 仓库里有什么
 
